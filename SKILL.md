@@ -1,6 +1,6 @@
 ---
 name: skill-recorder-analyzer
-description: "Analyze screen recordings into reusable agent skills."
+description: "Analyze Microsoft Skill Recorder sessions and turn local timelines, events, narration, and keyframes into reusable agent skills."
 version: 1.0.0
 author: Hermes Agent + Microsoft (prompts adapted from microsoft/skill-recorder)
 license: MIT
