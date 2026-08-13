@@ -2,7 +2,7 @@
 
 **将一次 Skill Recorder 会话转化为可复用的智能体 Skill。**
 
-[English](README.md) | 简体中文
+**语言：** [English](README.md) · 简体中文 · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md)
 
 Skill Recorder Analyzer 是一个仅包含指令的 `SKILL.md`，供能够检查本地文件和图像的智能体使用。它读取录制的工作会话，重建用户意图和有序工作流，并将观察到的操作流程转化为可复用、经过泛化的 Skill。
 
