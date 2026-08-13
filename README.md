@@ -2,6 +2,8 @@
 
 **Turn a Skill Recorder session into a reusable agent skill.**
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Skill Recorder Analyzer is an instruction-only `SKILL.md` for agents that can inspect local files and images. It reads a recorded work session, reconstructs the user's intent and ordered workflow, and turns the observed procedure into a reusable, generalized skill.
 
 This project analyzes existing session data; it is **not** a screen recorder or a replay engine. It is not affiliated with Microsoft, GitHub, or Hermes Agent.
